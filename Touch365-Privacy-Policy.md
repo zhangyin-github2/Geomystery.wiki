@@ -1,5 +1,6 @@
 # Touch365 Privacy Policy
 _Dec 7, 2017_
+
 Your privacy is an important factor that Touch365 (that's us) considers in the development of our services. We are committed to being transparent and open. This Touch365 Privacy Policy explains generally how we receive information about you, and what we do with that information once we have it. 
 ## What do we mean by "personal information"?
 For us, "personal information" means information which refers to you, like your photos and geographical location information of the photos.
